@@ -1,1 +1,3 @@
-Welcome to the 22itl03 wiki!
+1.Git instlltion
+
+![image](https://github.com/user-attachments/assets/8658822f-34e7-40b6-9498-eeca8dac4398)
