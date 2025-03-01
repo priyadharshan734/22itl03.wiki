@@ -24,6 +24,11 @@
 ![Screenshot 2025-03-01 121957](https://github.com/user-attachments/assets/237a00bd-8c67-415c-91a5-dca8a86bee8a)
 13)docker run -d -p 04:80 docker/getting-started
 ![Screenshot 2025-03-01 123503](https://github.com/user-attachments/assets/bcd8d179-fe03-434b-84a4-9f603393c656)
+14) docker login
+![Screenshot 2025-03-01 140149](https://github.com/user-attachments/assets/624b064a-179c-4fe9-b63b-6df2368db08e)
+15) docker logout
+![Screenshot 2025-03-01 140512](https://github.com/user-attachments/assets/8c2616a1-81bf-4eca-ac9c-a9175ed1364a)
+
 
 
 
