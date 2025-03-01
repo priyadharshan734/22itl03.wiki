@@ -16,6 +16,10 @@
 ![Screenshot 2025-03-01 115140](https://github.com/user-attachments/assets/5684d38c-af3b-40c4-b411-da864d54582c)
 9) docker pull docker/getting-started
 ![Screenshot 2025-03-01 120259](https://github.com/user-attachments/assets/14bbf260-48e2-4a12-b99a-4cf8b00a40f7)
+10) docker image ls
+![Screenshot 2025-03-01 120948](https://github.com/user-attachments/assets/b204522d-68ce-4066-8cd5-e6e003642027)
+11) docker run docker/getting-started
+![Screenshot 2025-03-01 121525](https://github.com/user-attachments/assets/00b5166d-0b7d-49c9-9c26-365783f53a50)
 
 
 
