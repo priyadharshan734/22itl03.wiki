@@ -20,4 +20,7 @@ PS C:\Users\Admin>
 ![Screenshot 2025-03-01 112632](https://github.com/user-attachments/assets/7fdb314c-5914-451b-8226-c9a45f9652db)
 5)docker run hello-world
 ![Screenshot 2025-03-01 113439](https://github.com/user-attachments/assets/19201392-b1bf-4889-a43c-e4f33ef4f767)
+6)docker ps-a
+![Screenshot 2025-03-01 114443](https://github.com/user-attachments/assets/fcc4b9b8-eb03-4141-9523-ed8d1242ec55)
+
 
