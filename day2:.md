@@ -1,9 +1,7 @@
 docker version
 ![Screenshot 2025-03-01 103344](https://github.com/user-attachments/assets/1a82c98a-f38a-4c68-93c4-847336665ad1)
-
-
 docker pull nginx
-
+![Screenshot 2025-03-01 104959](https://github.com/user-attachments/assets/5e29962d-d5b5-47bd-a0e8-f4edf6a077ef)
 3)docker pull hello-world
 Windows PowerShell
 Copyright (C) Microsoft Corporation. All rights reserved.
@@ -18,4 +16,8 @@ Digest: sha256:bfbb0cc14f13f9ed1ae86abc2b9f11181dc50d779807ed3a3c5e55a6936dbdd5
 Status: Downloaded newer image for hello-world:latest
 docker.io/library/hello-world:latest
 PS C:\Users\Admin>  
+4)docker rmi nginx
+![Screenshot 2025-03-01 112632](https://github.com/user-attachments/assets/7fdb314c-5914-451b-8226-c9a45f9652db)
+5)docker run hello-world
+![Screenshot 2025-03-01 113439](https://github.com/user-attachments/assets/19201392-b1bf-4889-a43c-e4f33ef4f767)
 
