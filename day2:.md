@@ -22,5 +22,9 @@ PS C:\Users\Admin>
 ![Screenshot 2025-03-01 113439](https://github.com/user-attachments/assets/19201392-b1bf-4889-a43c-e4f33ef4f767)
 6)docker ps-a
 ![Screenshot 2025-03-01 114443](https://github.com/user-attachments/assets/fcc4b9b8-eb03-4141-9523-ed8d1242ec55)
+7)docker ps
+![Screenshot 2025-03-01 114854](https://github.com/user-attachments/assets/f9cc3f18-e00b-4ddc-afa6-f3315212235b)
+8)docker rm 946c7aa47da6
+![Screenshot 2025-03-01 115140](https://github.com/user-attachments/assets/5684d38c-af3b-40c4-b411-da864d54582c)
 
 
