@@ -26,5 +26,9 @@ PS C:\Users\Admin>
 ![Screenshot 2025-03-01 114854](https://github.com/user-attachments/assets/f9cc3f18-e00b-4ddc-afa6-f3315212235b)
 8)docker rm 946c7aa47da6
 ![Screenshot 2025-03-01 115140](https://github.com/user-attachments/assets/5684d38c-af3b-40c4-b411-da864d54582c)
+9) docker pull docker/getting-started
+![Screenshot 2025-03-01 120259](https://github.com/user-attachments/assets/14bbf260-48e2-4a12-b99a-4cf8b00a40f7)
+
+
 
 
