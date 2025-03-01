@@ -22,6 +22,9 @@
 ![Screenshot 2025-03-01 121525](https://github.com/user-attachments/assets/00b5166d-0b7d-49c9-9c26-365783f53a50)
 12) docker run -d docker/getting-started
 ![Screenshot 2025-03-01 121957](https://github.com/user-attachments/assets/237a00bd-8c67-415c-91a5-dca8a86bee8a)
+13)docker run -d -p 04:80 docker/getting-started
+![Screenshot 2025-03-01 123503](https://github.com/user-attachments/assets/bcd8d179-fe03-434b-84a4-9f603393c656)
+
 
 
 
