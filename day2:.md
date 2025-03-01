@@ -1,5 +1,6 @@
 docker version
-![Screenshot 2025-03-01 103344](https://github.com/user-attachments/assets/a32b82ec-20c9-4e8c-a12b-93ef650a43b0)
+![Screenshot 2025-03-01 103344](https://github.com/user-attachments/assets/1a82c98a-f38a-4c68-93c4-847336665ad1)
+
 
 docker pull nginx
 
