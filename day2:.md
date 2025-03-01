@@ -28,6 +28,11 @@
 ![Screenshot 2025-03-01 140149](https://github.com/user-attachments/assets/624b064a-179c-4fe9-b63b-6df2368db08e)
 15) docker logout
 ![Screenshot 2025-03-01 140512](https://github.com/user-attachments/assets/8c2616a1-81bf-4eca-ac9c-a9175ed1364a)
+16)hello-world.py
+![Screenshot 2025-03-01 144859](https://github.com/user-attachments/assets/9533c107-bc2d-4ff8-bcca-8df7979b294f)
+
+
+
 
 
 
